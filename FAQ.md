@@ -12,8 +12,11 @@ As a last resort, you can also uninstall the version installed by your package m
 
 ### Do I need any other programs?
 
-yt-dlp works reasonably well on its own on most sites. However, some sites - most notably YouTube - serve higher quality formats as separate audio and video. You will need [ffmpeg](https://www.ffmpeg.org/) to download and merge such formats. yt-dlp also uses many other optional dependencies for additional features. See [Dependencies](https://github.com/yt-dlp/yt-dlp#dependencies) for more information.
+yt-dlp works reasonably well on its own on most sites. However, some sites - most notably YouTube - serve higher quality formats as separate audio and video. You will need [ffmpeg](https://www.ffmpeg.org/) to download and merge such formats.
 
+YouTube itself also needs a JavaScript runtime in most cases. See [EJS](https://github.com/yt-dlp/yt-dlp/wiki/EJS).
+
+yt-dlp can provide some additional features in exchange for some optional dependencies. See [Dependencies](https://github.com/yt-dlp/yt-dlp#dependencies).
 
 ### I extracted a video URL, but it does not play on another machine / in my web browser
 
