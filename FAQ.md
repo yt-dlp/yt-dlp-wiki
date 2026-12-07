@@ -201,3 +201,25 @@ However, common grounds for exclusion from yt-dlp are:
 
 Any of these reasons are enough for a site to be excluded from yt-dlp.
 This list is not exhaustive. It is up to the discretion of the maintainers as to whether or not a site will be included in yt-dlp.
+
+
+
+### Annoying ERROR (linux-snap-application): "Unable to download video: [Errno 13]  Permission denied: '/media/yourname/yourmovie.ytdl'"?
+
+Check your and the rights of yt-dlp at snap, does it look like?
+```
+snap connections yt-dlp
+Interface        Plug                    Slot              Notes
+home             yt-dlp:home             :home             -
+network          yt-dlp:network          :network          -
+network-bind     yt-dlp:network-bind     :network-bind     -
+```
+...maybe you have to add removable-media:
+```
+sudo snap connect yt-dlp:removable-media
+```
+you dont need anymore, or it is not this error..
+```
+sudo snap disconnect yt-dlp:removable-media
+```
+remove the rights again...
